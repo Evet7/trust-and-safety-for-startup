@@ -48,7 +48,7 @@ More chapters will follow the same shape.
 Install the repo as a Claude Code plugin, so every chapter loads as a skill in every repo:
 
 ```text
-/plugin marketplace add Evet7/trust-and-safety-for-startups
+/plugin marketplace add Evet7/trust-and-safety-for-startup
 /plugin install trust-and-safety-handbook@trust-and-safety-handbook
 ```
 
