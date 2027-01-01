@@ -1,0 +1,5 @@
+# One term per line, case insensitive, extended regex allowed.
+# Lines starting with # are ignored. Keep your real list out of the repo.
+# Examples: your employer, vendor names, internal code names.
+example-company
+example-codename
