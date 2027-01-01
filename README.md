@@ -85,6 +85,10 @@ ln -s ../../scripts/check-no-company-data.sh .git/hooks/pre-commit
 
 Public. New chapters follow the same shape. Issues and suggestions are welcome.
 
+## How this was made
+
+I made this handbook with help from AI tools. I decide what goes in, and I'm responsible for what it says.
+
 ## License
 
 Chapters are [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): reuse and adapt them with credit. Scripts and plugin files are MIT. See `LICENSE`.
